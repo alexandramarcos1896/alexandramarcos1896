@@ -4,7 +4,7 @@ Hey there! Welcome to my GitHub profile. I'm Alexandra Marcos, and I'm passionat
 
 ## About Me ℹ️
 
-- 🌱 I'm currently learning frontend development in React and Angular frameworks.
+- 🌱 I'm currently doing my Master of Science at The University of Chicago.
 - 💬 Ask me about Machine Learning and Data Analytics.
 - 😄 Pronouns: She/her.
 
@@ -13,12 +13,9 @@ Hey there! Welcome to my GitHub profile. I'm Alexandra Marcos, and I'm passionat
 <div style="columns: 2;">
     
 ### Programming Languages:
-- C
-- Stata
-- Matlab
-- JavaScript
 - R (💖)
 - Python
+- SQL
 
 ### Databases: 🛢️
 - SQL Server
