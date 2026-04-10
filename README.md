@@ -59,6 +59,7 @@ Here are some projects I'm proud of:
 1. [COVID19-PERU](https://github.com/alexandramarcos1896/covidPeru): The goal of this package is to facilitate the use of the information we have available on the government’s open data portal regarding COVID.
 2. [ML Bookdown](https://github.com/alexanderquispe/ml_book): This book is designed to give readers practical, hands-on experience in applying machine learning algorithms using both R and Python, two of the most popular programming languages in data science. The book balances theory and practice, ensuring that you not only understand how machine learning algorithms work but also how to implement them effectively with real-world datasets.
 3. [DSToolkit](https://github.com/Mirkiux/DSToolkit): To streamline the process of cleaning and training a machine learning (ML) model, a set of utility functions can significantly reduce the time spent on data preprocessing.
+4. [Breaking Bureau](https://github.com/uchicago-2026-capp30122/project-breaking_bureau): Co-developed an interactive Streamlit dashboard analyzing 526,264 immigration-related news articles (GDELT) against U.S. labor and stock market data (BLS, Yahoo Finance). Built the News Overview tab featuring daily volume trends, spike event detection, media source treemaps, and tone heatmaps.
 
 ## Let's Connect 🌐
 
